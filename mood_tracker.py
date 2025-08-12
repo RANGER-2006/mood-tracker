@@ -31,7 +31,7 @@ def load_data(username):
             for d in list(data.keys()):
                 if isinstance(data[d], dict):
                     data[d] = [data[d]]
-            return data1
+            return data
     return {}
 
 def save_data():
